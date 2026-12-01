@@ -1,0 +1,49 @@
+name: Link check
+
+# Not part of ci.yml and not on pull requests, for the reason the other sites
+# give: this job talks to third-party hosts, so its failures are usually
+# somebody else's outage, and a job cancelled by its own timeout cancels the
+# whole workflow run it belongs to.
+#
+# It builds first, because the HTML only exists in _site after Eleventy has
+# run. The links worth watching are the Routledge product page, the Mainstream
+# article the excerpts page reproduces, and the sites listed under
+# Complementary resources. On the schedule a dead link fails the run, which
+# GitHub reports to the owner by email; link rot needs no commit to happen.
+#
+# 403 and 429 are accepted: Mainstream answers 403 to a robot and loads in a
+# browser, so a 403 is a blocked check and not a dead page.
+on:
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+
+# Read-only: this workflow checks the site and writes nothing back to it.
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build, so there is HTML to crawl
+        run: npx eleventy
+
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --accept 200,204,301,302,403,429
+            --exclude "localhost|127.0.0.1|example.com|x.com|wa.me"
+            --root-dir "${{ github.workspace }}/_site"
+            --timeout 30 --max-retries 2 "_site/**/*.html"
+          fail: true
