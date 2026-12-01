@@ -13,6 +13,22 @@ name: Link check
 #
 # 403 and 429 are accepted: Mainstream answers 403 to a robot and loads in a
 # browser, so a 403 is a blocked check and not a dead page.
+#
+# `--fallback-extensions html` is what lets it read an internal link. The pages
+# link each other the way the host serves them, without the extension
+# (`href="works"`, which Netlify answers from works.html), and lychee resolves
+# a local link against the filesystem, where only works.html exists. So it
+# called all seven internal links broken and failed every run from the day it
+# was written, while every one of them answered 200 on whatcounts.in. The flag
+# tells it to try the extension, which is the host's own rule.
+#
+# `lycheeVersion` is pinned because the flag is a property of the binary, not
+# of the action, and this job runs weekly with no commit behind it: a floating
+# binary is how it would break again with nothing to point at. v0.24.2 is the
+# action's own default today and its documented options include the flag.
+#
+# Internal links are also checked by `scripts/check.mjs` on every push, with no
+# network, so a broken one fails a pull request rather than waiting for Monday.
 on:
   schedule:
     - cron: '23 7 * * 1'
@@ -41,8 +57,10 @@ jobs:
 
       - uses: lycheeverse/lychee-action@v2
         with:
+          lycheeVersion: v0.24.2
           args: >-
             --accept 200,204,301,302,403,429
+            --fallback-extensions html
             --exclude "localhost|127.0.0.1|example.com|x.com|wa.me"
             --root-dir "${{ github.workspace }}/_site"
             --timeout 30 --max-retries 2 "_site/**/*.html"

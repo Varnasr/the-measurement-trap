@@ -56,6 +56,24 @@ The checks cover what breaks without erroring:
   nowhere, and Eleventy will not complain.
 - **The OpenDyslexic face is shipped, not just its licence.** If the `.woff2`
   files go missing the reading-font toggle falls back silently to the default.
+- **Every internal link in the built site resolves to a file.** Added 1 December
+  2026, and it closed a real gap: the cross-link check above reads the essay
+  sources, so nothing had ever looked at the links between the four top-level
+  pages. The pages link each other the way the host serves them, without the
+  extension (`href="works"` on the home page, which Netlify answers from
+  works.html), so the check resolves a link the way a browser and the host
+  resolve it together: against the directory holding the page, then allowing
+  the extension and the index file the host adds. Three faults were injected
+  and each fails, including a page-relative asset link on an essay page, which
+  is the case that proves the base directory is right.
+
+  The weekly lychee crawl had been failing on exactly these seven links since
+  the day it was written, calling every one of them broken because it resolved
+  them against the filesystem alone. All seven answer 200 on whatcounts.in, so
+  it was a false failure and nobody could act on it. It now passes
+  `--fallback-extensions html`, which is the host's own rule, and pins
+  `lycheeVersion` because the flag belongs to the binary rather than to the
+  action and the job runs weekly with no commit behind it.
 
 ## The claims check out
 

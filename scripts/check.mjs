@@ -140,5 +140,61 @@ check("the built site exists and every essay reached it", () => {
   return `${essays.length} essay pages in _site`;
 });
 
+check("every internal link in the built site resolves to a file", () => {
+  // The pages link each other the way the host serves them, without the
+  // extension: `href="works"` on the home page, which Netlify answers from
+  // works.html. So a link has to be resolved the way a browser and the host
+  // resolve it together, against the page's own directory and then allowing
+  // the extension and the index file the host adds. Nothing did that before,
+  // so the only check on these links was the weekly lychee crawl, which
+  // resolves them against the filesystem alone, called all seven of them
+  // broken, and had failed every run since it was written. The essay
+  // cross-links above are checked in the source; these are the ones only the
+  // built site shows.
+  const site = join(ROOT, "_site");
+  assert(existsSync(site), "_site is missing; run `npx eleventy` first");
+  const pages = [];
+  const walk = (d) => {
+    for (const e of readdirSync(d, { withFileTypes: true })) {
+      const p = join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith(".html")) pages.push(p);
+    }
+  };
+  walk(site);
+
+  const served = (p) => {
+    // A page's base directory, which is what a relative link resolves
+    // against, is the directory holding it, whether it is served as
+    // /works (from works.html) or /essays/x/ (from index.html).
+    const rel = p.slice(site.length).replace(/\\/g, "/");
+    return rel.slice(0, rel.lastIndexOf("/") + 1);
+  };
+  const resolves = (path) => {
+    const f = join(site, decodeURIComponent(path));
+    if (path.endsWith("/")) return existsSync(join(f, "index.html"));
+    return (existsSync(f) && statSync(f).isFile())
+      || existsSync(f + ".html")
+      || existsSync(join(f, "index.html"));
+  };
+
+  const broken = [];
+  let checked = 0;
+  for (const p of pages) {
+    const html = readFileSync(p, "utf8");
+    for (const m of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+      const raw = m[1].trim();
+      if (!raw || /^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(raw)) continue;
+      const url = new URL(raw, "http://site" + served(p));
+      if (url.pathname === "/") continue;
+      checked++;
+      if (!resolves(url.pathname))
+        broken.push(`${p.slice(site.length + 1)} -> ${raw} (${url.pathname})`);
+    }
+  }
+  assert(broken.length === 0, broken.join("; "));
+  return `${checked} links across ${pages.length} pages`;
+});
+
 console.log(failures === 0 ? "\nPASS - all checks passed" : `\nFAIL - ${failures} check(s) failed`);
 process.exit(failures ? 1 : 0);
