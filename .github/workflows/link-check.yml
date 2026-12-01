@@ -13,6 +13,10 @@ name: Link check
 #
 # 403 and 429 are accepted: Mainstream answers 403 to a robot and loads in a
 # browser, so a 403 is a blocked check and not a dead page.
+#
+# Internal links are written without .html (/works, /excerpts), which Netlify
+# serves and lychee cannot resolve on disk without --fallback-extensions html.
+# The first run, on 1 December 2026, reported those seven links as errors.
 on:
   schedule:
     - cron: '23 7 * * 1'
@@ -45,5 +49,6 @@ jobs:
             --accept 200,204,301,302,403,429
             --exclude "localhost|127.0.0.1|example.com|x.com|wa.me"
             --root-dir "${{ github.workspace }}/_site"
+            --fallback-extensions html
             --timeout 30 --max-retries 2 "_site/**/*.html"
           fail: true
