@@ -7,7 +7,7 @@ date: 2026-04-21
 readtime: 12 min read
 ---
 
-House listing for India's sixteenth census began in April 2026. Population enumeration is due in February 2027, with the reference moment fixed at midnight on the first of March. Question ten on the schedule asks the respondent's caste, and it is open-ended, so people state it in their own words rather than choosing from a list.<sup><a href="#fn1" id="ref1">1</a></sup>
+House listing for India's sixteenth census began in April 2026. Population enumeration runs through February 2027 in most of the country, with the reference moment fixed at midnight on the first of March. Snow-bound areas are counted against 1 October 2026, and Goa, Uttar Pradesh, Punjab and the rest of Uttarakhand against 5 January 2027. Question ten on the schedule asks the respondent's caste, and it is open-ended, so people state it in their own words rather than choosing from a list.<sup><a href="#fn1" id="ref1">1</a></sup>
 
 The last time an Indian census published a full caste tabulation, J.H. Hutton was Census Commissioner and the year was 1931.
 
@@ -76,11 +76,11 @@ Bihar also showed what a usable number does next. Having found that the backward
 
 ## What rides on 2027
 
-Three separate things now wait on this census, which is a heavier load than any enumeration should carry.
+Two things now wait on this census, and a third no longer does. Delimitation and women's reservation were to follow the count. The amendment of December 2026 cut both loose from it.
 
 The first is reservation policy. A national caste distribution would replace the Mandal extrapolation, and Bihar's figures suggest the replacement will not be a small adjustment in states where backward class shares have been estimated conservatively. It also bears on the sub-categorisation of the Other Backward Classes, examined by the commission under Justice G. Rohini appointed in 2017, which turns on whether the benefits of the 27 per cent have been captured by a few dominant castes within the list.
 
-The second is delimitation. The allocation of Lok Sabha seats between states has been frozen on the 1971 census since the Forty-second Amendment of 1976, a freeze extended by the Eighty-fourth Amendment in 2001 until the first census taken after 2026.<sup><a href="#fn4" id="ref4">4</a></sup> The census of 2027 is that census.
+The second is delimitation, and here the position changed after this essay was first written. The allocation of Lok Sabha seats between states has been frozen on the 1971 census since the Forty-second Amendment of 1976, and the Eighty-fourth Amendment in 2001 extended the freeze until the first census taken after 2026.<sup><a href="#fn4" id="ref4">4</a></sup> That would have made the census of 2027 the trigger. The Constitution (One Hundred and Seventh Amendment) Act, 2026, which received assent on 12 December, holds the allocation on 1971 until 2051 and raises each state's seats by half. The count now in the field does not move a seat. [The essay on the freeze](/essays/a-parliament-frozen-at-1971/) sets out what the amendment does.
 
 <figure class="figure wide">
 <svg viewBox="0 0 760 246" role="img" aria-label="Population per Lok Sabha seat, 2011 population against current seats. Rajasthan holds about 1.6 times as many people per seat as Kerala.">
@@ -118,22 +118,22 @@ The second is delimitation. The allocation of Lok Sabha seats between states has
 <text class="ch-val ch-c" x="654.4" y="102.5">1.67m</text>
 <text class="ch-lbl ch-c" x="654.4" y="203.0">Kerala</text>
 </svg>
-<figcaption><b>Population per Lok Sabha seat, 2011 census population against current seat allocation.</b> Seat shares have been frozen on the 1971 census since 1976. A seat in Rajasthan now holds about 1.6 times as many people as a seat in Kerala. <span class="src">Source: author's calculation from Census of India 2011 and current seat allocation.</span></figcaption>
+<figcaption><b>Population per Lok Sabha seat, 2011 census population against current seat allocation.</b> Seat shares have been frozen on the 1971 census since 1976. A seat in Rajasthan holds about 1.6 times as many people as a seat in Kerala. <span class="src">Source: author's calculation from Census of India 2011 and current seat allocation.</span></figcaption>
 </figure>
 
-The chart above uses the 2011 populations against the seat counts still in force. Rajasthan has about 2.74 million people per Lok Sabha seat and Kerala about 1.67 million, which means a vote in Kerala carries something close to one and two-thirds the weight of a vote in Rajasthan. That gap is the price of the freeze, and it was a deliberate price, paid so that states that reduced their fertility fastest would not be penalised with fewer seats. Unfreezing on 2027 population would move seats from the south and the smaller northern states toward Uttar Pradesh, Bihar, Rajasthan and Madhya Pradesh.
+The chart above uses the 2011 populations against the seat counts still in force. Rajasthan has about 2.74 million people per Lok Sabha seat and Kerala about 1.67 million, which means a vote in Kerala carries something close to one and two-thirds the weight of a vote in Rajasthan. That gap is the price of the freeze, and it was a deliberate price, paid so that states that reduced their fertility fastest would not be penalised with fewer seats. Redistributing seats on the 2027 population would have moved them from the south and the smaller northern states toward Uttar Pradesh, Bihar, Rajasthan and Madhya Pradesh. The amendment leaves that gap in place until 2051.
 
-The third is women's reservation. The Constitution (One Hundred and Sixth Amendment) Act, 2023 reserves a third of the seats in the Lok Sabha and the state assemblies for women, and makes commencement conditional on the publication of the relevant census figures and the delimitation exercise that follows. The reservation exists in law and cannot begin until the count is done.
+The third is women's reservation. The Constitution (One Hundred and Sixth Amendment) Act, 2023 reserves a third of the seats in the Lok Sabha and the state assemblies for women, and made commencement conditional on the publication of the relevant census figures and the delimitation that follows. The amendment of December 2026 ties the reservation to the delimitation of the enlarged house, and no longer to the census.
 
-## The same instrument, three claims
+## The same instrument, two claims
 
-So a single enumeration will be asked to settle the share of the backward classes, redistribute parliamentary power between states, and trigger a reservation for women, each of which has parties who expect to lose by it.
+So a single enumeration will be asked to settle the share of the backward classes, and it will be read against the freeze and the new reservation, each of which has parties who expect to lose by it.
 
 That is a great deal to hang on a question with an open answer field, asked by an enumerator with a tablet, of a respondent who may reasonably give a different answer to a different official on a different day. The 2011 exercise showed what happens when the design is wrong. The data are collected, the money is spent, and the tables never appear. Whether 2027 avoids that outcome depends on decisions about code frames and classification that are being taken now, quietly, by people whose names are not in the newspapers.
 
 <section class="footnotes">
 <ol>
-<li id="fn1">Ministry of Home Affairs notification S.O. 2681(E), 16 June 2025, fixing 1 March 2027 as the reference date, with 1 October 2026 for snow-bound areas. The decision to include caste enumeration was taken by the Cabinet Committee on Political Affairs on 30 April 2025. <a href="#ref1">&#8617;</a></li>
+<li id="fn1">Ministry of Home Affairs notification S.O. 2681(E), 16 June 2025, fixing 1 March 2027 as the reference date, with 1 October 2026 for snow-bound areas. A notification of 5 September 2026 superseded it and added 5 January 2027 for Goa, Uttar Pradesh, Punjab and the areas of Uttarakhand that are not snow-bound. The decision to include caste enumeration was taken by the Cabinet Committee on Political Affairs on 30 April 2025. <a href="#ref1">&#8617;</a></li>
 <li id="fn2">Socio-Economic and Caste Census 2011, conducted by the Ministry of Rural Development and the Ministry of Housing and Urban Poverty Alleviation, with the caste component under the Ministry of Social Justice and Empowerment; cost of ₹4,893.60 crore; expert group under Arvind Panagariya constituted in 2015. The deprivation data were released in 2015; the caste tables were not. <a href="#ref2">&#8617;</a></li>
 <li id="fn3">Bihar caste-based survey, notified 6 June 2022, fieldwork from 7 January 2023, second phase from 15 April to 15 May 2023, results released 2 October 2023. Total surveyed population 13,07,25,310. <a href="#ref3">&#8617;</a></li>
 <li id="fn4">Constitution (Forty-second Amendment) Act, 1976 and Constitution (Eighty-fourth Amendment) Act, 2001, on the freeze in seat allocation; Constitution (One Hundred and Sixth Amendment) Act, 2023, on women's reservation and its conditionality. <a href="#ref4">&#8617;</a></li>
