@@ -1,6 +1,6 @@
 ---
 title: "A century of missing women"
-dek: "The Indian census has returned more men than women at every count since 1901. The decline sat in the tables for seventy years before anyone read it as an indictment, and the number that matters most is now sixteen years old."
+dek: "The Indian census has returned more men than women at every count since 1901. The decline sat in the tables for seventy years before anyone read it as an indictment, and the number that matters most is now sixteen years old, dating from the census of 2011."
 kicker: Measurement
 author: Varna Sri Raman
 date: 2026-02-10
