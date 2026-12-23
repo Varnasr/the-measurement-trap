@@ -1,6 +1,6 @@
 ---
 title: "Sixteen years and forty questions"
-dek: "India's sixteenth census is being taken on phones, sixteen years after the last, with a population schedule of forty questions against twenty-nine in 2011. The date a census exists to fix, the moment at which everyone is counted, is 1 March 2027 for most of the country and 5 January 2027 for four states."
+dek: "India's sixteenth census is being taken on phones in 2027, sixteen years after the census of 2011 and six years after the one due in 2021, with a population schedule of forty questions against twenty-nine in 2011. The date a census exists to fix, the moment at which everyone is counted, is 1 March 2027 for most of the country and 5 January 2027 for four states."
 kicker: The census of 2027
 author: Varna Sri Raman
 date: 2026-12-01
@@ -45,7 +45,7 @@ With three reference dates, a state counted against 5 January and a state counte
 
 ## Sixteen years
 
-The last census was taken in 2011. The next one is dated 1 March 2027, a gap of sixteen years. The census of 2021 was announced earlier: a first notification in March 2019, house-listing from April to September 2020 and enumeration in February 2021. On 25 March 2020 the first phase and the National Population Register update were postponed "until further notice", and a reply in the Lok Sabha later said that the work had been "postponed in view of the coronavirus pandemic", with no new date. The notification of 16 June 2025 replaced the one of 2019.<sup><a href="#fn7" id="ref7">7</a></sup>
+A census is due every ten years. The last was taken in 2011, so the next was due in 2021. It is now dated 1 March 2027, a gap of sixteen years and six years behind schedule. The census of 2021 was announced earlier: a first notification in March 2019, house-listing from April to September 2020 and enumeration in February 2021. On 25 March 2020 the first phase and the National Population Register update were postponed "until further notice", and a reply in the Lok Sabha later said that the work had been "postponed in view of the coronavirus pandemic", with no new date. The notification of 16 June 2025 replaced the one of 2019.<sup><a href="#fn7" id="ref7">7</a></sup>
 
 Nothing in the public record sets a date for the results. The Cabinet's note says the data are to be made available "at the shortest possible time", down to "the lowest Administrative Unit i.e. Village/Ward level".
 
