@@ -5,6 +5,10 @@ kicker: Elections and the roll
 author: Varna Sri Raman
 date: 2026-12-01
 readtime: 11 min read
+related:
+  - name: "Off the Roll"
+    url: "https://offtheroll.in"
+    note: "State-by-state counts of names left off or deleted in the Special Intensive Revision."
 ---
 
 On 24 June 2025 the Election Commission of India ordered a Special Intensive Revision of the electoral rolls, to cover the entire country and to begin in Bihar. The roll in Bihar then held 7,89,69,844 electors. The draft published on 1 August 2025 held 7,24,05,756. The final roll of 30 September held 7,41,92,357.<sup><a href="#fn1" id="ref1">1</a></sup>

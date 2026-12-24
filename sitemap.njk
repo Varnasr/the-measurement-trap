@@ -1,0 +1,35 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://whatcounts.in/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://whatcounts.in/essays/</loc>
+    <lastmod>{{ collections.essays[0].date | isoDate }}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{%- for post in collections.essays %}
+  <url>
+    <loc>https://whatcounts.in{{ post.url }}</loc>
+    <lastmod>{{ post.date | isoDate }}</lastmod>
+    <priority>0.7</priority>
+  </url>
+{%- endfor %}
+  <url>
+    <loc>https://whatcounts.in/excerpts</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://whatcounts.in/works</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

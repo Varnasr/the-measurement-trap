@@ -5,6 +5,13 @@ kicker: Women and the economy
 author: Varna Sri Raman
 date: 2026-05-05
 readtime: 11 min read
+related:
+  - name: "Some Perspective"
+    url: "https://someperspective.info/explore/jobs/"
+    note: "Unemployment and labour-force series from the Periodic Labour Force Survey."
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps of women's work outside agriculture from the 2025 survey."
 ---
 
 On 25 February 2025 the Ministry of Statistics and Programme Implementation released the results of the second all-India Time Use Survey, covering January to December 2024. Among persons aged six and above, women spent 289 minutes a day on unpaid domestic services for their households and men spent 88. In the first such survey, for 2019, the figures were 299 and 97.<sup><a href="#fn1" id="ref1">1</a></sup>

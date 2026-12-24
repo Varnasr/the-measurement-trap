@@ -5,6 +5,10 @@ kicker: Measurement
 author: Varna Sri Raman
 date: 2026-02-10
 readtime: 11 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps of sex ratio at birth and of age at marriage from the Sample Registration System."
 ---
 
 On the morning of 31 March 2011, C. Chandramouli, Registrar General and Census Commissioner of India, released the provisional totals of the fifteenth census. Two numbers about women went out that day. The first was that the sex ratio for the population as a whole had risen to 940 females per 1,000 males, the best figure since 1971. The second was that among children aged nought to six, the ratio had fallen to 914, lower than any count since 1961. Chandramouli called the second figure a matter of grave concern. When the final tables were published, both numbers moved up by a few points, to 943 and 919 respectively, which is why the two sets of figures circulating in Indian newspapers that decade never quite matched. Most of the coverage led with the first number.

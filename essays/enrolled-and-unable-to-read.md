@@ -5,6 +5,10 @@ kicker: Education
 author: Varna Sri Raman
 date: 2026-03-10
 readtime: 11 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps of reading levels and of children out of school from ASER 2024."
 ---
 
 Between September and November 2024, volunteers from local organisations in 605 rural districts knocked on doors in 17,997 villages and asked to see the children. They reached 649,491 of them. In each sampled household, every child aged five to sixteen was given the same two tasks, one at a time, sitting down: read as far as you can down a card that runs from letters to words to a short paragraph to a story, and do as much as you can of a set that runs from recognising the numeral 7 to dividing a three-digit number by a single digit. The story on the card is written at the level expected of a child finishing Std II. The tests have not changed since 2006, which is the entire point of them.

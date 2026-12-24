@@ -5,6 +5,10 @@ kicker: Health
 author: Varna Sri Raman
 date: 2026-12-22
 readtime: 6 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State figures from the sixth National Family Health Survey, each set beside the fifth survey's figure where the new survey repeats the measure."
 ---
 
 The sixth National Family Health Survey finished its fieldwork in December 2024. Its fact sheets for India and the states appeared on 29 May 2026, seventeen months later, and they carried 101 indicators where the fifth round's had 131.<sup><a href="#fn1" id="ref1">1</a></sup> The survey was not withheld. It arrived late and with a narrower list, and the government has given a reason for each.
