@@ -5,6 +5,10 @@ kicker: Caste and representation
 author: Varna Sri Raman
 date: 2026-04-21
 readtime: 12 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps drawn from the 2011 census, the data most of them still rest on until 2027."
 ---
 
 House listing for India's sixteenth census began in April 2026. Population enumeration runs through February 2027 in most of the country, with the reference moment fixed at midnight on the first of March. Snow-bound areas are counted against 1 October 2026, and Goa, Uttar Pradesh, Punjab and the rest of Uttarakhand against 5 January 2027. Question ten on the schedule asks the respondent's caste, and it is open-ended, so people state it in their own words rather than choosing from a list.<sup><a href="#fn1" id="ref1">1</a></sup>

@@ -157,6 +157,11 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 
 /* article footer */
 .art-foot{margin-top:3em;padding-top:1.3em;border-top:1px solid var(--rule);font-size:.95rem;color:var(--grey)}
+.art-foot .art-see{margin:0 0 20px}
+.art-foot .art-see-h{margin:0 0 6px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--grey)}
+.art-foot .art-see ul{list-style:none;margin:0;padding:0}
+.art-foot .art-see li{margin:0 0 6px;line-height:1.55}
+.art-foot .art-see a{text-decoration:underline;text-underline-offset:2px}
 .art-foot .art-bio{margin:0 0 12px;line-height:1.55}
 .art-foot .art-bio b{color:var(--ink)}
 .art-foot .art-contact{margin:0 0 12px;line-height:1.55}

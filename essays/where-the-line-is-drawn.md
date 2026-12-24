@@ -5,6 +5,13 @@ kicker: Poverty and prices
 author: Varna Sri Raman
 date: 2026-04-07
 readtime: 12 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps of household consumption and inequality from the 2023-24 survey."
+  - name: "Some Perspective"
+    url: "https://someperspective.info/explore/inequality/"
+    note: "Income and wealth shares over time, with the source of each series."
 ---
 
 In 1962 a working group of the Planning Commission put a figure on the minimum a person needed. It was ₹20 a month in rural areas and ₹25 in urban areas, at 1960-61 prices, with no variation between states.<sup><a href="#fn1" id="ref1">1</a></sup>

@@ -1,0 +1,23 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
+  <title>The Measurement Trap: essays</title>
+  <subtitle>Long-form, data-based essays on measurement, statistics and social progress, by Varna Sri Raman.</subtitle>
+  <link href="https://whatcounts.in/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://whatcounts.in/essays/" rel="alternate" type="text/html"/>
+  <id>https://whatcounts.in/essays/</id>
+  <updated>{{ collections.essays[0].date | isoDate }}T00:00:00Z</updated>
+  <author><name>Varna Sri Raman</name></author>
+{%- for post in collections.essays %}
+  <entry>
+    <title>{{ post.data.title | escape }}</title>
+    <link href="https://whatcounts.in{{ post.url }}" rel="alternate" type="text/html"/>
+    <id>https://whatcounts.in{{ post.url }}</id>
+    <updated>{{ post.date | isoDate }}T00:00:00Z</updated>
+    <summary>{{ post.data.dek | escape }}</summary>
+  </entry>
+{%- endfor %}
+</feed>

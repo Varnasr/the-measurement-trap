@@ -5,6 +5,10 @@ kicker: National accounts
 author: Varna Sri Raman
 date: 2026-12-01
 readtime: 11 min read
+related:
+  - name: "Some Perspective"
+    url: "https://someperspective.info/explore/economy/"
+    note: "The economy series behind the three indices, with sources."
 ---
 
 On 27 February 2026 the Ministry of Statistics and Programme Implementation released a new series of national accounts, with 2022-23 as the base year in place of 2011-12. In the new series the economy of 2022-23 is worth ₹261.18 lakh crore. In the old series the same year was worth ₹268.90 lakh crore.<sup><a href="#fn1" id="ref1">1</a></sup>

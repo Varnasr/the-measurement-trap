@@ -5,6 +5,10 @@ kicker: Statistics and the state
 author: Varna Sri Raman
 date: 2026-02-24
 readtime: 11 min read
+related:
+  - name: "Some Perspective"
+    url: "https://someperspective.info/explore/jobs/"
+    note: "Unemployment and labour-force series from the Periodic Labour Force Survey."
 ---
 
 On Monday 28 January 2019, the two non-official members of the National Statistical Commission resigned. P.C. Mohanan, a career statistician of more than thirty years standing who was acting as chairman, and J.V. Meenakshi, professor at the Delhi School of Economics, had both joined in June 2017 and had terms running to June 2020. Their departure left the Commission with two people on it: Pravin Srivastava, the Chief Statistician, and Amitabh Kant, chief executive of NITI Aayog. Three of the seven seats were already vacant.<sup><a href="#fn1" id="ref1">1</a></sup>

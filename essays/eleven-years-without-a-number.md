@@ -5,6 +5,10 @@ kicker: Poverty and prices
 author: Varna Sri Raman
 date: 2026-03-24
 readtime: 12 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps drawn from the 2023-24 household consumption expenditure survey."
 ---
 
 On 14 November 2019, Business Standard published the findings of a report that the government had decided not to publish. Somesh Jha had obtained the draft of <em>Key Indicators: Household Consumer Expenditure in India</em>, the National Statistical Office's report on the seventy-fifth round of the consumer expenditure survey, fielded between July 2017 and June 2018. Adjusted for inflation and expressed at 2009-10 prices, average monthly per capita consumption expenditure had fallen from ₹1,501 in 2011-12 to ₹1,446 in 2017-18, a decline of 3.7 per cent. Rural spending had fallen 8.8 per cent. Urban spending had risen 2 per cent.<sup><a href="#fn1" id="ref1">1</a></sup>

@@ -5,6 +5,10 @@ kicker: The census of 2027
 author: Varna Sri Raman
 date: 2026-12-01
 readtime: 9 min read
+related:
+  - name: "How India Lives"
+    url: "https://howindialives.impactmojo.in/explore"
+    note: "State maps drawn from the 2011 census, the data most of them still rest on until 2027."
 ---
 
 The Union Cabinet approved the census of 2027 on 12 December 2025 at a cost of ₹11,718.24 crore. The Press Information Bureau's note describes it as the "first Census by digital means in country", to be carried out by about thirty lakh field functionaries, "generally government teachers", who will do the work "in addition to their regular duties". About 18,600 technical staff are to be engaged for about 550 days.<sup><a href="#fn1" id="ref1">1</a></sup>

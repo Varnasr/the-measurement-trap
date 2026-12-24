@@ -217,3 +217,11 @@ number as a regression. `chokidar` went 3.6.0 to 4.0.3, which drops `braces`,
 
 Verified by building before and after on the same machine: `_site` is
 byte-identical, 36 files, and `scripts/check.mjs` passes both times.
+
+## The sitemap and the feed are generated, and essays can carry a See also block
+
+`sitemap.njk` and `feed.njk` write `/sitemap.xml` and `/feed.xml` from the essays collection. Until 24 December 2026 the sitemap was a static file naming two pages, so none of the sixteen essays was in it. Do not put a static `sitemap.xml` back: Eleventy would copy it over the generated one.
+
+An essay lists related work of the author's own in its frontmatter as `related:` entries with `name`, `url` and `note`. `_includes/article.njk` prints them under "See also" above the bio. Link only where the target holds data or analysis on the essay's subject, and write the note from that site's own description. `works.html` carries the full list of related projects.
+
+The weekly link check retries five times, twenty seconds apart, because a single connection reset from impactmojo.in failed the run of 21 December 2026.
